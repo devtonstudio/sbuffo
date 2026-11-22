@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "appId": "it.sbuffo.app",
+  "enabled": true,
+  "latestVersionCode": 94,
+  "latestVersionName": "2.0.6",
+  "minimumVersionCode": 0,
+  "deadlineUtc": null,
+  "message": "È disponibile una nuova versione di Sbuffo. Scopri le novità e aggiorna."
+}
